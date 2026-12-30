@@ -540,7 +540,7 @@ export function WorkspaceView({
           </section>
 
           {/* Right: Structured Brief — Clean Hairline-Ruled Editorial Index */}
-          <section id="sb-requirements-index" className="lg:col-span-7 relative overflow-hidden rounded-3xl border border-[#14241E]/12 bg-[#FAF9F3] p-6 sm:p-7 space-y-4 shadow-[0_18px_45px_-28px_rgba(17,33,28,0.22)]">
+          <section id="sb-requirements-index" className="scroll-mt-24 lg:col-span-7 relative overflow-hidden rounded-3xl border border-[#14241E]/12 bg-[#FAF9F3] p-6 sm:p-7 space-y-4 shadow-[0_18px_45px_-28px_rgba(17,33,28,0.22)]">
             {/* Soft matching terracotta & sage wash SVG header */}
             <svg aria-hidden="true" viewBox="0 0 600 96" preserveAspectRatio="none" className="pointer-events-none absolute inset-x-0 top-0 h-24 w-full opacity-55">
               <defs>
